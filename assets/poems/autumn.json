@@ -1,0 +1,14 @@
+{
+  "title":"山居秋暝","author":"王维","era":"唐","intro":2.8,
+  "voice":"zh-CN-YunjianNeural","rate":"-28%","music":0,
+  "shots":[
+    {"line":"空山新雨后","scene":"lake","seconds":3,"beat":"雨后屋灯从红枫后露出。"},
+    {"line":"天气晚来秋","scene":"leaf","seconds":4.2,"beat":"一片枫叶点破月影。"},
+    {"line":"明月松间照","scene":"pines","seconds":4.5,"beat":"从月影切到枝间的月亮。"},
+    {"line":"清泉石上流","scene":"stream","seconds":4.7,"beat":"小瀑落入溪潭，漂叶掠过。"},
+    {"line":"竹喧归浣女","scene":"walk","seconds":4.6,"beat":"两人沿竹径提篮归家，先听诗，再见脚步。"},
+    {"line":"莲动下渔舟","scene":"boat","seconds":5.2,"beat":"乌篷船从莲叶间显出。"},
+    {"line":"随意春芳歇","scene":"petal","seconds":4.6,"beat":"花瓣落下，呼应开场的红枫。"},
+    {"line":"王孙自可留","scene":"home","seconds":5.8,"beat":"灯舟和远屋相望，水面渐暗。"}
+  ]
+}

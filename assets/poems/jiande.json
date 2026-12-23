@@ -1,0 +1,10 @@
+{
+  "title":"宿建德江","author":"孟浩然","era":"唐","intro":2.9,
+  "voice":"zh-CN-YunjianNeural","rate":"-25%","music":-2,
+  "shots":[
+    {"line":"移舟泊烟渚","scene":"mooring","seconds":4.4,"beat":"从水面贴近归舟，船渐停，灯影还在轻晃。"},
+    {"line":"日暮客愁新","scene":"dusk","seconds":4.3,"beat":"画面向远山打开，余晖退去，留一盏远灯。"},
+    {"line":"野旷天低树","scene":"pines","seconds":4.5,"beat":"沿松梢望向空阔的天，近枝压低。"},
+    {"line":"江清月近人","scene":"reflection","seconds":5.2,"beat":"镜头贴近水中月影，最后留两拍微波。"}
+  ]
+}

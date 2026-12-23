@@ -1,0 +1,4 @@
+interface:
+  display_name: "古诗词影像 · Three.js"
+  short_description: "将古诗词编排为三维朗诵短片，复用镜头、逐句配音并检查步态与成片"
+  default_prompt: "用 $threejs-poetry-video 把孟浩然《宿建德江》制作成古诗朗诵短片，先验证关键镜头再交付成片。"
